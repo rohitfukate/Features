@@ -1,0 +1,15 @@
+The application includes a dashboard displaying:
+
+Category-wise counts
+
+Status-wise breakdown
+
+Summary metrics
+
+📈 Charts automatically update when records are:
+
+Added
+
+Updated
+
+Deleted
