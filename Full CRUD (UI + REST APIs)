@@ -1,0 +1,17 @@
+Users can:
+
+Create records
+
+View list & details
+
+Update records
+
+Delete records
+
+CRUD is implemented via:
+
+UI (forms & actions)
+
+REST APIs (POST, GET, PUT, PATCH, DELETE)
+
+All CRUD operations work on the LIVE deployment.
